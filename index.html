@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanConnect - Your Complete Urban Services Platform</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .category-btn.active {
+            background-color: #4f46e5;
+            color: white;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-feather="home" class="h-8 w-8 text-indigo-600"></i>
+                        <span class="ml-2 text-xl font-bold text-gray-900">UrbanConnect</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#" class="text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 border-indigo-500 text-sm font-medium">Home</a>
+                    <a href="#services" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Services</a>
+                    <a href="#providers" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Providers</a>
+                    <a href="#about" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">About</a>
+                    <a href="#contact" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Contact</a>
+                </div>
+                <div class="flex items-center">
+                    <button class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                        Sign In
+                    </button>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-controls="mobile-menu" aria-expanded="false">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-gradient text-white">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:py-24 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl" data-aos="fade-down">
+                    All Urban Services in One Place
+                </h1>
+                <p class="mt-6 max-w-lg mx-auto text-xl" data-aos="fade-up" data-aos-delay="100">
+                    From beauty salons to home construction, electronics repair to professional services - we connect you with trusted local providers.
+                </p>
+                <div class="mt-10" data-aos="fade-up" data-aos-delay="200">
+                    <div class="max-w-md mx-auto sm:max-w-xl lg:max-w-2xl">
+                        <div class="relative rounded-md shadow-sm">
+                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                <i data-feather="search" class="h-5 w-5 text-gray-400"></i>
+                            </div>
+                            <input type="text" class="focus:ring-indigo-500 focus:border-indigo-500 block w-full pl-10 pr-12 py-4 border border-transparent rounded-md text-gray-900" placeholder="What service do you need today?">
+                            <div class="absolute inset-y-0 right-0 flex items-center">
+                                <button class="bg-indigo-600 text-white px-6 py-2 rounded-r-md text-sm font-medium hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 h-full">
+                                    Search
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Categories -->
+    <div id="services" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl" data-aos="fade-up">
+                Explore Our Services
+            </h2>
+            <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto" data-aos="fade-up" data-aos-delay="100">
+                Comprehensive urban services to make your life easier
+            </p>
+        </div>
+
+        <div class="flex overflow-x-auto pb-4 space-x-4 scrollbar-hide" data-aos="fade-up" data-aos-delay="200">
+            <button class="category-btn active px-6 py-2 rounded-full border border-gray-300 text-sm font-medium whitespace-nowrap">
+                All Services
+            </button>
+            <button class="category-btn px-6 py-2 rounded-full border border-gray-300 text-sm font-medium whitespace-nowrap">
+                Beauty & Salon
+            </button>
+            <button class="category-btn px-6 py-2 rounded-full border border-gray-300 text-sm font-medium whitespace-nowrap">
+                Electronics
+            </button>
+            <button class="category-btn px-6 py-2 rounded-full border border-gray-300 text-sm font-medium whitespace-nowrap">
+                Construction
+            </button>
+            <button class="category-btn px-6 py-2 rounded-full border border-gray-300 text-sm font-medium whitespace-nowrap">
+                Home Services
+            </button>
+            <button class="category-btn px-6 py-2 rounded-full border border-gray-300 text-sm font-medium whitespace-nowrap">
+                Professional Services
+            </button>
+        </div>
+
+        <div class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            <!-- Beauty & Salon -->
+            <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out" data-aos="fade-up">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('http://static.photos/beauty/640x360/1')"></div>
+                <div class="p-6">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-indigo-100 p-2 rounded-full">
+                            <i data-feather="scissors" class="h-6 w-6 text-indigo-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Beauty & Salon</h3>
+                            <p class="text-gray-500">Haircuts, spa, nails & more</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-sm text-gray-500">50+ providers</span>
+                        <a href="#" class="text-indigo-600 text-sm font-medium hover:text-indigo-500">Explore →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Electronics -->
+            <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out" data-aos="fade-up" data-aos-delay="100">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('http://static.photos/technology/640x360/2')"></div>
+                <div class="p-6">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-indigo-100 p-2 rounded-full">
+                            <i data-feather="cpu" class="h-6 w-6 text-indigo-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Electronics</h3>
+                            <p class="text-gray-500">Sales, repairs & accessories</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-sm text-gray-500">35+ providers</span>
+                        <a href="#" class="text-indigo-600 text-sm font-medium hover:text-indigo-500">Explore →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Construction -->
+            <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out" data-aos="fade-up" data-aos-delay="200">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('http://static.photos/construction/640x360/3')"></div>
+                <div class="p-6">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-indigo-100 p-2 rounded-full">
+                            <i data-feather="tool" class="h-6 w-6 text-indigo-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Construction</h3>
+                            <p class="text-gray-500">Planning, building & renovation</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-sm text-gray-500">20+ providers</span>
+                        <a href="#" class="text-indigo-600 text-sm font-medium hover:text-indigo-500">Explore →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Home Services -->
+            <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out" data-aos="fade-up">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('http://static.photos/home/640x360/4')"></div>
+                <div class="p-6">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-indigo-100 p-2 rounded-full">
+                            <i data-feather="home" class="h-6 w-6 text-indigo-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Home Services</h3>
+                            <p class="text-gray-500">Cleaning, plumbing & more</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-sm text-gray-500">40+ providers</span>
+                        <a href="#" class="text-indigo-600 text-sm font-medium hover:text-indigo-500">Explore →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional Services -->
+            <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out" data-aos="fade-up" data-aos-delay="100">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('http://static.photos/office/640x360/5')"></div>
+                <div class="p-6">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-indigo-100 p-2 rounded-full">
+                            <i data-feather="briefcase" class="h-6 w-6 text-indigo-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Professional Services</h3>
+                            <p class="text-gray-500">Legal, financial & consulting</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-sm text-gray-500">30+ providers</span>
+                        <a href="#" class="text-indigo-600 text-sm font-medium hover:text-indigo-500">Explore →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Automotive -->
+            <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out" data-aos="fade-up" data-aos-delay="200">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('http://static.photos/automotive/640x360/6')"></div>
+                <div class="p-6">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-indigo-100 p-2 rounded-full">
+                            <i data-feather="truck" class="h-6 w-6 text-indigo-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Automotive</h3>
+                            <p class="text-gray-500">Repairs, maintenance & parts</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-sm text-gray-500">25+ providers</span>
+                        <a href="#" class="text-indigo-600 text-sm font-medium hover:text-indigo-500">Explore →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- How It Works -->
+    <div class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl" data-aos="fade-up">
+                    How UrbanConnect Works
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    Simple steps to get the services you need
+                </p>
+            </div>
+
+            <div class="mt-12 grid gap-8 md:grid-cols-3">
+                <div class="text-center" data-aos="fade-up">
+                    <div class="mx-auto h-16 w-16 bg-indigo-100 rounded-full flex items-center justify-center">
+                        <i data-feather="search" class="h-8 w-8 text-indigo-600"></i>
+                    </div>
+                    <h3 class="mt-6 text-lg font-medium text-gray-900">Find a Service</h3>
+                    <p class="mt-2 text-gray-500">
+                        Browse our categories or search for specific services you need.
+                    </p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="mx-auto h-16 w-16 bg-indigo-100 rounded-full flex items-center justify-center">
+                        <i data-feather="user-check" class="h-8 w-8 text-indigo-600"></i>
+                    </div>
+                    <h3 class="mt-6 text-lg font-medium text-gray-900">Choose a Provider</h3>
+                    <p class="mt-2 text-gray-500">
+                        View profiles, ratings, and reviews to select the best provider.
+                    </p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="mx-auto h-16 w-16 bg-indigo-100 rounded-full flex items-center justify-center">
+                        <i data-feather="calendar" class="h-8 w-8 text-indigo-600"></i>
+                    </div>
+                    <h3 class="mt-6 text-lg font-medium text-gray-900">Book & Enjoy</h3>
+                    <p class="mt-2 text-gray-500">
+                        Schedule an appointment or request on-demand service.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Providers -->
+    <div id="providers" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl" data-aos="fade-up">
+                Featured Service Providers
+            </h2>
+            <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto" data-aos="fade-up" data-aos-delay="100">
+                Trusted professionals in your area
+            </p>
+        </div>
+
+        <div class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            <!-- Provider 1 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('http://static.photos/beauty/640x360/7')"></div>
+                <div class="p-6">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-12 w-12 rounded-full" src="http://static.photos/people/200x200/1" alt="">
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Elegance Salon</h3>
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                </div>
+                                <span class="ml-2 text-sm text-gray-500">(128 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p class="text-gray-500">Professional hair styling, coloring, and beauty treatments with 10+ years of experience.</p>
+                    </div>
+                    <div class="mt-6 flex justify-between items-center">
+                        <span class="text-sm font-medium text-gray-900">Starting from $25</span>
+                        <button class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Provider 2 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('http://static.photos/technology/640x360/8')"></div>
+                <div class="p-6">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-12 w-12 rounded-full" src="http://static.photos/people/200x200/2" alt="">
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">TechFix Solutions</h3>
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                </div>
+                                <span class="ml-2 text-sm text-gray-500">(95 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p class="text-gray-500">Expert electronics repair for phones, laptops, and home appliances with warranty.</p>
+                    </div>
+                    <div class="mt-6 flex justify-between items-center">
+                        <span class="text-sm font-medium text-gray-900">Starting from $30</span>
+                        <button class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Provider 3 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('http://static.photos/construction/640x360/9')"></div>
+                <div class="p-6">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-12 w-12 rounded-full" src="http://static.photos/people/200x200/3" alt="">
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">SolidBuild Contractors</h3>
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-yellow-400"></i>
+                                    <i data-feather="star" class="h-4 w-4 text-gray-300"></i>
+                                </div>
+                                <span class="ml-2 text-sm text-gray-500">(72 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p class="text-gray-500">Licensed construction services for residential and commercial projects.</p>
+                    </div>
+                    <div class="mt-6 flex justify-between items-center">
+                        <span class="text-sm font-medium text-gray-900">Free Consultation</span>
+                        <button class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="bg-indigo-700 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold sm:text-4xl" data-aos="fade-up">
+                    What Our Customers Say
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-indigo-200 mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    Real experiences from our community
+                </p>
+            </div>
+
+            <div class="mt-12 grid gap-8 md:grid-cols-3">
+                <div class="bg-white bg-opacity-10 p-8 rounded-lg backdrop-filter backdrop-blur-sm" data-aos="fade-up">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-12 w-12 rounded-full" src="http://static.photos/people/200x200/4" alt="">
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium">Sarah Johnson</h3>
+                            <p class="text-indigo-200">Homeowner</p>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p class="text-indigo-100">
+                            "UrbanConnect helped me find the perfect contractor for my kitchen renovation. The process was seamless and the results were amazing!"
+                        </p>
+                    </div>
+                    <div class="mt-4 flex">
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white bg-opacity-10 p-8 rounded-lg backdrop-filter backdrop-blur-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-12 w-12 rounded-full" src="http://static.photos/people/200x200/5" alt="">
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium">Michael Chen</h3>
+                            <p class="text-indigo-200">Small Business Owner</p>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p class="text-indigo-100">
+                            "As a busy entrepreneur, UrbanConnect saves me so much time finding reliable service providers. The electronics repair service was fast and affordable."
+                        </p>
+                    </div>
+                    <div class="mt-4 flex">
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white bg-opacity-10 p-8 rounded-lg backdrop-filter backdrop-blur-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-12 w-12 rounded-full" src="http://static.photos/people/200x200/6" alt="">
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium">David Rodriguez</h3>
+                            <p class="text-indigo-200">Frequent User</p>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p class="text-indigo-100">
+                            "I've used UrbanConnect for everything from haircuts to plumbing issues. Every experience has been excellent with highly rated professionals."
+                        </p>
+                    </div>
+                    <div class="mt-4 flex">
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                        <i data-feather="star" class="h-5 w-5 text-yellow-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-indigo-700 rounded-lg shadow-xl overflow-hidden">
+                <div class="px-6 py-12 sm:p-16">
+                    <div class="md:flex md:items-center md:justify-between">
+                        <div class="md:w-1/2">
+                            <h2 class="text-3xl font-extrabold text-white sm:text-4xl" data-aos="fade-right">
+                                Ready to find your perfect service provider?
+                            </h2>
+                            <p class="mt-4 max-w-2xl text-lg text-indigo-200" data-aos="fade-right" data-aos-delay="100">
+                                Join thousands of satisfied customers who found the right professionals for their needs.
+                            </p>
+                        </div>
+                        <div class="mt-8 md:mt-0 md:w-1/2 md:pl-8" data-aos="fade-left">
+                            <div class="bg-white rounded-lg p-6 shadow-lg">
+                                <h3 class="text-lg font-medium text-gray-900">Get Started Today</h3>
+                                <form class="mt-6 space-y-4">
+                                    <div>
+                                        <label for="name" class="sr-only">Name</label>
+                                        <input type="text" id="name" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" placeholder="Your Name">
+                                    </div>
+                                    <div>
+                                        <label for="email" class="sr-only">Email</label>
+                                        <input type="email" id="email" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" placeholder="Your Email">
+                                    </div>
+                                    <div>
+                                        <button type="submit" class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                                            Sign Up Free
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-medium mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white">Beauty & Salon</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Electronics</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Construction</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Home Services</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Professional Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-medium mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Careers</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Press</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Blog</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-medium mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white">Help Center</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Safety Center</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Community Guidelines</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Disputes</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-medium mb-4">Download App</h3>
+                    <div class="space-y-4">
+                        <a href="#" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700">
+                            <i data-feather="apple" class="mr-2"></i> App Store
+                        </a>
+                        <a href="#" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700">
+                            <i data-feather="play" class="mr-2"></i> Google Play
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <h4 class="text-sm font-medium mb-2">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-300 hover:text-white">
+                                <i data-feather="facebook"></i>
+                            </a>
+                            <a href="#" class="text-gray-300 hover:text-white">
+                                <i data-feather="twitter"></i>
+                            </a>
+                            <a href="#" class="text-gray-300 hover:text-white">
+                                <i data-feather="instagram"></i>
+                            </a>
+                            <a href="#" class="text-gray-300 hover:text-white">
+                                <i data-feather="linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8">
+                <p class="text-gray-400 text-sm text-center">
+                    &copy; 2023 UrbanConnect. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Category buttons functionality
+        document.querySelectorAll('.category-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                document.querySelectorAll('.category-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+
+        feather.replace();
+    </script>
+</body>
+</html>
